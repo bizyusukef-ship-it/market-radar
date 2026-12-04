@@ -31,8 +31,8 @@
     "impact": "high",
     "unit": "万人",
     "consensus": null,
-    "prior": null,
-    "actual": null,
+    "prior": "+6.0",
+    "actual": "+16.5",
     "meaning": "米雇用統計の中核。景気の強さと賃金インフレ圧力を映す。",
     "deep_dive": [
       "毎月第1金曜発表。ヘッドラインのNFPと同時に<b>失業率</b>と<b>平均時給（前月比/前年比）</b>が出る。インフレ観点では平均時給が最重要。",
